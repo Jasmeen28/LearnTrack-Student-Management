@@ -36,10 +36,10 @@ public class Main {
                         System.out.println("Exiting system. Goodbye!");
                         break;
                     default:
-                        System.out.println("Invalid option! [cite: 154]");
+                        System.out.println("Invalid option!");
                 }
             } catch (NumberFormatException e) {
-                System.out.println("Error: Please enter a valid number! [cite: 168, 169]");
+                System.out.println("Error: Please enter a valid number!");
             }
         }
         sc.close();
